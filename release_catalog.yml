@@ -3504,3 +3504,191 @@ components:
     developerDocumentationAvailable: true
     trainingTutorialsAvailable: true
     trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/intelligent-edge-management
+
+  - id: "ScienceAgentBackend:1.0.1"
+    owner: "Hansol Lee"
+    primaryThrust: "core/CI4AI"
+    name: "Science Agent Interface"
+    status: "PrototypeRelease"
+    description: >-
+      Science Agent helps researchers use ICICLE services through natural-language
+      requests. This backend authenticates Tapis users, preserves their conversations
+      and uploaded files, and supplies a remote agent with user-specific context for
+      ArrayMorph storage and Smart Labeler workflows.
+    componentVersion: "1.0.1"
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+      - related_to: "arraymorph:1.2"
+        relationship_type: "DependsOn"
+      - related_to: "SmartLabelingServiceForObjectDetection:0.2.0"
+        relationship_type: "DependsOn"
+    licenseUrl: "https://github.com/ICICLE-ai/science-agent-backend?tab=MIT-1-ov-file"
+    publicAccess: true
+    sourceCodeUrl: "https://github.com/ICICLE-ai/science-agent-backend"
+    codeReviewConducted: false
+    testsWritten: true
+    developerDocumentationAvailable: true
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/scienceagent-interface
+
+  - id: "FEAST:0.5.0"
+    owner: James DeSilver
+    primaryThrust: useInspired/SF
+    name: FEAST
+    status: ProductionRelease
+    description: The Food Access and Strategy Simulation tool is a powerful resource for analyzing and simulating the effects of adding or removing stores on household food access.
+    componentVersion: 0.5.0
+    targetIcicleRelease: 2026-11
+    licenseUrl: https://github.com/ICICLE-ai/Food-Access-Model?tab=BSD-3-Clause-1-ov-file
+    publicAccess: true
+    sourceCodeUrl: https://github.com/ICICLE-ai/Food-Access-Model
+    codeReviewConducted: true
+    testsWritten: true
+    developerDocumentationAvailable: true
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/feast
+
+  - id: "HARP:2.1.0"
+    owner: "Manikya Swathi"
+    primaryThrust: "core/AI4CI"
+    name: "HARP UI"
+    status: "PrototypeRelease"
+    description: "HARP profiles scientific applications across HPC systems, trains regression models from execution history, and predicts runtime and resource needs. Its Tapis-backed sweep service distributes profiling jobs across systems and exposes the workflow through a browser interface."
+    componentVersion: "2.1.0"
+    targetIcicleRelease: 2026-11
+    licenseUrl: "https://github.com/ICICLE-ai/HARP-UI?tab=BSD-3-Clause-1-ov-file"
+    publicAccess: true
+    sourceCodeUrl: "https://github.com/ICICLE-ai/HARP-UI"
+    codeReviewConducted: false
+    testsWritten: true
+    developerDocumentationAvailable: true
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/harp-ui
+
+  - id: "MultimodalYieldEstimation:0.1.0"
+    owner: "Sarikaa Sridhar"
+    primaryThrust: "core/FoundationAI"
+    name: "Multimodal Yield Estimation"
+    status: "AlphaRelease"
+    description: "A transformer-based model that estimates plot-level corn yield (bu/acre) from weekly text captions of field conditions and UAS RGB images of the plot, at any point in the growing season. Includes the trained checkpoint, inference scripts that compute Qwen3 text and DINOv3 image embeddings, and the training code."
+    componentVersion: "0.1.0"
+    targetIcicleRelease: 2026-11
+    licenseUrl: "https://huggingface.co/ICICLE-AI/multimodal-yield-estimation/blob/main/LICENSE"
+    publicAccess: true
+    sourceCodeUrl: "https://huggingface.co/ICICLE-AI/multimodal-yield-estimation"
+    codeReviewConducted: false
+    testsWritten: false
+    developerDocumentationAvailable: true
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/multimodal-yield-estimation
+
+  - id: NoCodeWorkflowStudio:0.3.0
+    name: No-Code Workflow Studio
+    owner: Hari Subramoni
+    primaryThrust: core/AI4CI
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+      - related_to: icicleai-tapisui-extension:0.1.0
+        relationship_type: DependsOn
+    componentVersion: 0.3.0
+    publicAccess: true
+    usageDocumentationAvailable: true
+    usageDocumentationUrl: https://icicle-ai.github.io/training-catalog/docs/category/no-code-workflow-studio
+    developerDocumentationAvailable: true
+    developerDocumentationUrl: https://github.com/ICICLE-ai/workflow-orchestrator/tree/main/docs
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/no-code-workflow-studio
+    status: AlphaRelease
+    description:
+      The No-Code Workflow Studio is a web-based application that allows users to create, manage, and execute workflows without writing any code. It provides a visual interface for designing workflows, integrating various services, and automating tasks. The studio supports drag-and-drop functionality, making it accessible to users with varying levels of technical expertise.
+    licenseUrl: https://github.com/ICICLE-ai/workflow-orchestrator?tab=BSD-3-Clause-1-ov-file
+    sourceCodeUrl: https://github.com/ICICLE-ai/workflow-orchestrator
+
+  - id: "NoCodeImageLab:0.1.1"
+    owner: "Hari Subramoni"
+    primaryThrust: "core/CI4AI"
+    name: "No-Code Image Lab"
+    status: "AlphaRelease"
+    description: "A browser-based OpenCV pipeline builder: build an image pre-processing pipeline in an interactive editor with live preview, then run it at scale as a Tapis batch job over every image in a folder tree — or standalone via CLI or container."
+    componentVersion: "0.1.1"
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+      - related_to: "icicleai-tapisui-extension:0.1.0"
+        relationship_type: "DependsOn"
+    licenseUrl: "https://github.com/ICICLE-ai/opencv-image-playground?tab=BSD-3-Clause-1-ov-file"
+    publicAccess: true
+    sourceCodeUrl: "https://github.com/ICICLE-ai/opencv-image-playground"
+    codeReviewConducted: false
+    testsWritten: false
+    developerDocumentationAvailable: false
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/no-code-image-lab
+
+  - id: SmartSegmentor:0.3.0
+    name: Intelligent Semantic Segmentation & Annotation
+    owner: Hari Subramoni
+    primaryThrust: core/AI4CI
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+    - related_to: icicleai-tapisui-extension:0.1.0
+      relationship_type: DependsOn
+    componentVersion: 0.3.0
+    publicAccess: true
+    usageDocumentationAvailable: true
+    usageDocumentationUrl: https://icicle-ai.github.io/training-catalog/docs/category/smart-segmentor
+    developerDocumentationAvailable: false
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/intelligent-semantic-segmentation--annotation
+    status: AlphaRelease
+    description: A streamlined, HPC-backed pipeline dedicated exclusively to semantic and instance image
+      segmentation using interactive masking tools and Tapis job execution.
+    licenseUrl: https://github.com/ICICLE-ai/smart_labeler?tab=BSD-3-Clause-1-ov-file
+    sourceCodeUrl: https://github.com/ICICLE-ai/smart_labeler
+
+  - id: SmartVideoSegmentor:0.1.1
+    name: Video Segmentation & Tracking
+    owner: Hari Subramoni
+    primaryThrust: core/AI4CI
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+    - related_to: icicleai-tapisui-extension:0.1.0
+      relationship_type: DependsOn
+    componentVersion: 0.1.1
+    publicAccess: true
+    usageDocumentationAvailable: true
+    usageDocumentationUrl: https://icicle-ai.github.io/training-catalog/docs/category/smart-video-segmentor
+    developerDocumentationAvailable: false
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/video-segmentation-and-tracking
+    status: AlphaRelease
+    description: 'Segment objects in a video by annotating a few keyframes, then track every object through
+      the whole video with the SAM3 Video Service running on a GPU node. Results export as an annotated
+      MP4, COCO JSON, or a full frames-and-masks dataset written straight to HPC storage via Tapis.
+
+      '
+    licenseUrl: https://github.com/ICICLE-ai/smart_labeler?tab=BSD-3-Clause-1-ov-file
+    sourceCodeUrl: https://github.com/ICICLE-ai/smart_labeler
+
+  - id: SmartDetector:0.3.0
+    name: Smart Labeling Service for Object Detection
+    owner: Hari Subramoni
+    primaryThrust: core/AI4CI
+    targetIcicleRelease: 2026-11
+    hasDependentComponents:
+    - related_to: icicleai-tapisui-extension:0.1.0
+      relationship_type: DependsOn
+    componentVersion: 0.3.0
+    publicAccess: true
+    usageDocumentationAvailable: true
+    usageDocumentationUrl: https://icicle-ai.github.io/training-catalog/docs/category/smart-labeling-service-for-object-detection
+    developerDocumentationAvailable: false
+    trainingTutorialsAvailable: true
+    trainingTutorialsUrl: https://icicle-ai.github.io/training-catalog/docs/category/smart-labeling-service-for-object-detection
+    status: AlphaRelease
+    description: 'A 7-step HPC-backed pipeline for few-shot object detection, from interactive image annotation
+      through class support generation, proposal visualization, and Tapis-powered job execution. Also includes
+      a Semantic Segmentation pipeline for polygon and pixel-mask annotation with SAM3-assisted labeling.
+
+      '
+    licenseUrl: https://github.com/ICICLE-ai/smart_labeler?tab=BSD-3-Clause-1-ov-file
+    sourceCodeUrl: https://github.com/ICICLE-ai/smart_labeler
