@@ -3566,6 +3566,355 @@
       <data key="sourceCodeUrl">https://github.com/ICICLE-ai/smart_labeler</data>
       <data key="labels">:Component</data>
     </node>
+    <node id="160">
+      <data key="id">FNASLCD:0.1.0</data>
+      <data key="owner">Sina Mahdipour Saravani</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="name">FNAS-LCD</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">Latency-constrained neural architecture search: an analytic, zero-shot proxy score combined with frontier enumeration over a precomputed block lookup table selects an architecture under a target latency budget, then trains it on SDSC Expanse and exports it. Ships as a web service (dataset upload, search, job tracking, model download) plus a CLI.</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/FNAS-LCD/tree/main?tab=GPL-3.0-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/FNAS-LCD</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="developerDocumentationUrl">https://github.com/ICICLE-ai/FNAS-LCD/blob/main/docs/development.md</data>
+      <data key="trainingTutorialsAvailable">False</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/fnas-lcd</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="161">
+      <data key="id">AutoOptTabular:0.1.0</data>
+      <data key="owner">Nick Cliffel</data>
+      <data key="primaryThrust">core/FoundationAI</data>
+      <data key="name">Auto Opt Tabular</data>
+      <data key="status">BetaRelease</data>
+      <data key="description">An API to run AutoOpt and AutoDL frameworks for tabular datasets</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/auto-opt-tabular-service/blob/main/LICENSE</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/auto-opt-tabular-service</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">False</data>
+      <data key="trainingTutorialsAvailable">False</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/auto-opt</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="162">
+      <data key="id">SECUREPrivacyParticipantServer:1.0.0</data>
+      <data key="owner">Osama Zafar</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">S.E.C.U.R.E. Privacy Participant Server</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">Dataset storage, privacy tooling (differential privacy, location privacy, k-anonymity), local model training for collaborative learning, and membership-inference risk analysis. Part of S.E.C.U.R.E. Privacy, Secure Exchange, Compliance, Understanding &amp; Risk Evaluation: a domain-agnostic collaborative machine learning platform where researchers analyze data and train models together with privacy-preserving features.</data>
+      <data key="componentVersion">1.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/secure-privacy-participant-server?tab=BSD-3-Clause-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/secure-privacy-participant-server</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="developerDocumentationUrl">https://github.com/ICICLE-ai/secure-privacy-participant-server#readme</data>
+      <data key="trainingTutorialsAvailable">False</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/secure</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="163">
+      <data key="id">ProofofThought:2.0.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="name">Proof of Thought</data>
+      <data key="status">BetaRelease</data>
+      <data key="description">Proof of Thought combines language models with Z3 to generate and verify formal reasoning. It supports an agentic SMT-LIB workflow, direct SMT-LIB and a JSON DSL.</data>
+      <data key="componentVersion">2.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/proofofthought?tab=MIT-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/proofofthought</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/proof-of-thought</data>
+      <data key="developerDocumentationUrl">https://debarghag.github.io/proofofthought/</data>
+      <data key="website">https://debarghag.github.io/proofofthought/</data>
+      <data key="releaseNotesUrl">https://github.com/DebarghaG/proofofthought/blob/main/CHANGELOG.md</data>
+      <data key="pypiPackage">proofofthought:2.0.0</data>
+      <data key="citation">Ganguly, Iyengar, Chaudhary, and Kalyanaraman (2024). Proof of Thought: Neurosymbolic Program Synthesis Allows Robust and Interpretable Reasoning. https://openreview.net/forum?id=Pxx3r14j3U</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="164">
+      <data key="id">LeanGuard:0.2.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">LeanGuard</data>
+      <data key="status">BetaRelease</data>
+      <data key="description">LeanGuard checks agent tool calls against temporal policies written in Lean 4. Its Python host evaluates permissions through the compiled Lean engine and records decisions before tool execution.</data>
+      <data key="componentVersion">0.2.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/LeanGuard?tab=MIT-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/LeanGuard</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/leanguard</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="165">
+      <data key="id">ForteAPI:0.1.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/FoundationAI</data>
+      <data key="name">Forte API</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">Forte API detects out-of-distribution images using feature embeddings and representation typicality. The detector can be fit on in-distribution examples alone.</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/forte-api?tab=MIT-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/forte-api</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/forte</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="166">
+      <data key="id">LabelingCopilot:0.0.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/Software</data>
+      <data key="name">Labeling Copilot</data>
+      <data key="status">PrototypeRelease</data>
+      <data key="description">Labeling Copilot combines active-learning image retrieval, model-assisted annotation, and optional synthetic data generation in a local labeling workflow.</data>
+      <data key="componentVersion">0.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/labelingcopilot?tab=MIT-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/labelingcopilot</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/labelingcopilot</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="167">
+      <data key="id">TrustTheTypical:0.0.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/FoundationAI</data>
+      <data key="name">Trust The Typical</data>
+      <data key="status">PrototypeRelease</data>
+      <data key="description">Trust The Typical (T3) learns the distribution of acceptable prompts and scores out-of-distribution inputs. This repository implements the method and the experiments in the ICLR 2026 paper.</data>
+      <data key="componentVersion">0.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/trust-the-typical/blob/main/LICENSE</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/trust-the-typical</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/trust-the-typical</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="168">
+      <data key="id">GrammarsofFormalUncertainty:0.1.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/FoundationAI</data>
+      <data key="name">Grammars of Formal Uncertainty</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">Grammars of Formal Uncertainty uses probabilistic context-free grammars to estimate uncertainty in generated code and formal reasoning tasks.</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/grammars-formal-uncertainty?tab=MIT-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/grammars-formal-uncertainty</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/grammars-of-formal-uncertainty</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="169">
+      <data key="id">Eureka:0.1.0</data>
+      <data key="owner">Debargha Ganguly</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">Eureka</data>
+      <data key="status">PrototypeRelease</data>
+      <data key="description">Eureka runs open-weight models on Lean theorem-proving tasks in a sandbox. Lean Beam supports interactive proof development, and Comparator verifies candidate proofs.</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl" />
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/eureka</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">False</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/eureka</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="170">
+      <data key="id">PerformanceModelingofLLMServing:0.1.0</data>
+      <data key="owner">Biyao Zhang</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">Performance Modeling of LLM Serving</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">A CPU-only simulator for performance and energy modeling of LLM inference serving. It mocks vLLM's CUDA execution with learned XGBoost regressors that predict per-step latency and energy, and replays production request traces against a real OpenAI-compatible server endpoint via AIPerf — no GPU, model weights, or network access needed. Distributed as source and as a ready-to-run Docker image.</data>
+      <data key="componentVersion">0.1.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/Performance_Modeling_of_LLM_Serving?tab=MIT-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/Performance_Modeling_of_LLM_Serving</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/performance-modeling-of-llm-serving</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="171">
+      <data key="id">SmartCurriculumDesigner:1.2.0</data>
+      <data key="name">Smart Curriculum Designer</data>
+      <data key="description">An AI-driven educational framework that integrates automated curriculum generation with an end-to-end computer vision pipeline, enabling experiential AI literacy learning for K-12 and undergraduate education through real-world datasets.</data>
+      <data key="owner">Hari Subramoni</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="componentVersion">1.2.0</data>
+      <data key="publicAccess">True</data>
+      <data key="licenseUrl">https://opensource.org/licenses/BSD-3-Clause</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/curriculum-generator</data>
+      <data key="usageDocumentationAvailable">True</data>
+      <data key="usageDocumentationUrl">https://icicle-ai.github.io/training-catalog/docs/category/smart-curriculum-designer</data>
+      <data key="developerDocumentationAvailable">False</data>
+      <data key="status">AlphaRelease</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/smart-curriculum-designer</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="172">
+      <data key="id">SmartLabelingServiceForObjectDetection:0.3.1</data>
+      <data key="name">Smart Labeling Service for Object Detection</data>
+      <data key="description">A 7-step HPC-backed pipeline for few-shot object detection, from interactive image annotation through class support generation, proposal visualization, and Tapis-powered job execution. Also includes a Semantic Segmentation pipeline for polygon and pixel-mask annotation with SAM3-assisted labeling.</data>
+      <data key="owner">Hari Subramoni</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/smart_labeler?tab=BSD-3-Clause-1-ov-file</data>
+      <data key="componentVersion">0.3.1</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/smart_labeler</data>
+      <data key="usageDocumentationAvailable">True</data>
+      <data key="usageDocumentationUrl">https://icicle-ai.github.io/training-catalog/docs/category/smart-labeling-service-for-object-detection</data>
+      <data key="developerDocumentationAvailable">False</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/smart-labeling-service-for-object-detection</data>
+      <data key="status">AlphaRelease</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="173">
+      <data key="id">NoCodeWorkflowStudio:0.4.0</data>
+      <data key="name">No-Code Workflow Studio</data>
+      <data key="owner">Hari Subramoni</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="componentVersion">0.4.0</data>
+      <data key="publicAccess">True</data>
+      <data key="usageDocumentationAvailable">True</data>
+      <data key="usageDocumentationUrl">https://icicle-ai.github.io/training-catalog/docs/category/no-code-workflow-studio</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="developerDocumentationUrl">https://github.com/ICICLE-ai/workflow-orchestrator/tree/main/docs</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/no-code-workflow-studio</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">The No-Code Workflow Studio is a web-based application that allows users to create, manage, and execute workflows without writing any code. It provides a visual interface for designing workflows, integrating various services, and automating tasks. The studio supports drag-and-drop functionality, making it accessible to users with varying levels of technical expertise.</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/workflow-orchestrator?tab=BSD-3-Clause-1-ov-file</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/workflow-orchestrator</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="174">
+      <data key="id">ICICLEAIEmbedService:0.3.0</data>
+      <data key="owner">Amit Vyas</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">ICICLE AI Embed Service</data>
+      <data key="status">BetaRelease</data>
+      <data key="description">Self-hosted, OpenAI-compatible text embedding service (/v2/embeddings, /v2/models). Runs Google's EmbeddingGemma 2 in-process on CPU with onnxruntime by default (weight-only int8, 768-d; Qwen3-Embedding and other ONNX models via env), or forwards to any OpenAI-compatible model server such as llama.cpp, vLLM or HF TEI, keeping the remote model's own vector size unless shortened on request or via DEFAULT_DIMENSIONS. Auth (none or JWTs from any OIDC/JWKS issuer), Redis query cache, MLflow metrics and all other settings are configured through environment variables.</data>
+      <data key="componentVersion">0.3.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/icicle-ai-embed-service?tab=GPL-3.0-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/icicle-ai-embed-service</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="developerDocumentationUrl">https://icicle-ai.github.io/training-catalog/api/ICICLE%20Embedding%20Service/icicle-ai-embed-service</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/icicle-embedding-service</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="175">
+      <data key="id">ICICLEAIVectorDBService:2.0.0</data>
+      <data key="owner">Amit Vyas</data>
+      <data key="primaryThrust">core/CI4AI</data>
+      <data key="name">ICICLE AI Vector DB Service</data>
+      <data key="status">ProductionRelease</data>
+      <data key="description">Multi-tenant vector storage and retrieval API for RAG, built on FastAPI and Qdrant. Clients send embeddings from any model; the service keeps each user's data isolated and searches by similarity, MMR, hybrid (dense + BM25) or keyword, with plug-in cross-encoder reranking (ONNX on CPU or an external TEI/vLLM server), shared tenant collections with editor and admin roles, and vendor-neutral JWT auth (OIDC or Tapis), all configured through environment variables.</data>
+      <data key="componentVersion">2.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/icicle-ai-vector-service?tab=GPL-3.0-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/icicle-ai-vector-service</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="testsWritten">True</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="developerDocumentationUrl">https://icicle-ai.github.io/training-catalog/api/ICICLE%20Vector%20DB%20Service/icicle-ai-vector-service</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/icicle-vector-db-service</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="176">
+      <data key="id">ICICLEAIChatbook:2.0.0</data>
+      <data key="owner">Amit Vyas</data>
+      <data key="primaryThrust">core/AI4CI</data>
+      <data key="name">ICICLE AI Chatbook</data>
+      <data key="status">ProductionRelease</data>
+      <data key="description">An interactive marimo app with two modes: Chat with ICICLE AI, which answers questions about ICICLE's components and services from a shared knowledge base and shows the passages it used, and RAG Lab, a hands-on RAG (retrieval-augmented generation) playground built on the ICICLE AI Tapis services.</data>
+      <data key="componentVersion">2.0.0</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://github.com/ICICLE-ai/icicle-chatbook?tab=GPL-3.0-1-ov-file</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://github.com/ICICLE-ai/icicle-chatbook</data>
+      <data key="codeReviewConducted">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/icicle-chatbook</data>
+      <data key="labels">:Component</data>
+    </node>
+    <node id="177">
+      <data key="id">MultimodalYieldEstimation:0.2.1</data>
+      <data key="owner">Sarikaa Sridhar</data>
+      <data key="primaryThrust">core/FoundationAI</data>
+      <data key="name">Multimodal Yield Estimation</data>
+      <data key="status">AlphaRelease</data>
+      <data key="description">A transformer-based model that estimates plot-level corn yield (bu/acre) from weekly text captions of field conditions and UAS RGB images of the plot, at any point in the growing season. Includes the trained checkpoint, inference scripts that compute Qwen3 text and DINOv3 image embeddings, and the training code.</data>
+      <data key="componentVersion">0.2.1</data>
+      <data key="targetIcicleRelease">2026-12</data>
+      <data key="licenseUrl">https://huggingface.co/ICICLE-AI/multimodal-yield-estimation/blob/main/LICENSE</data>
+      <data key="publicAccess">True</data>
+      <data key="sourceCodeUrl">https://huggingface.co/ICICLE-AI/multimodal-yield-estimation</data>
+      <data key="codeReviewConducted">False</data>
+      <data key="testsWritten">False</data>
+      <data key="developerDocumentationAvailable">True</data>
+      <data key="trainingTutorialsAvailable">True</data>
+      <data key="trainingTutorialsUrl">https://icicle-ai.github.io/training-catalog/docs/category/multimodal-yield-estimation</data>
+      <data key="labels">:Component</data>
+    </node>
     <edge source="1" target="3">
       <data key="label">DependsOn</data>
     </edge>
@@ -3812,6 +4161,12 @@
     <edge source="71" target="159">
       <data key="label">DependsOn</data>
     </edge>
+    <edge source="71" target="172">
+      <data key="label">DependsOn</data>
+    </edge>
+    <edge source="71" target="173">
+      <data key="label">DependsOn</data>
+    </edge>
     <edge source="73" target="75">
       <data key="label">DependsOn</data>
     </edge>
@@ -3962,10 +4317,22 @@
     <edge source="135" target="143">
       <data key="label">DependsOn</data>
     </edge>
+    <edge source="139" target="174">
+      <data key="label">DependsOn</data>
+    </edge>
+    <edge source="140" target="175">
+      <data key="label">DependsOn</data>
+    </edge>
+    <edge source="141" target="176">
+      <data key="label">DependsOn</data>
+    </edge>
     <edge source="142" target="143">
       <data key="label">DependsOn</data>
     </edge>
     <edge source="146" target="151">
+      <data key="label">DependsOn</data>
+    </edge>
+    <edge source="154" target="177">
       <data key="label">DependsOn</data>
     </edge>
   </graph>
